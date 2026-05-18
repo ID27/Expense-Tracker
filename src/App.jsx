@@ -62,8 +62,8 @@ dashboardExpenses.forEach((expense) => {
 
   const remaining = budget - totalSpending
   function addExpense() {
-  if (title === "" || amount === "") {
-    alert("Please enter a title and an amount")
+  if (title === "" || amount === "" || Number(amount) <= 0) {
+    alert("Please enter a title and an amount greater than 0")
     return
   }
 
