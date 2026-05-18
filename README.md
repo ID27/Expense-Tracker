@@ -39,7 +39,7 @@ VITE_DEMO_PASSWORD=your_password
 ```
 
 ## Live Demo
-Open Link: expense-tracker-bznphzocb-id27s-projects.vercel.app
+Open Link: [expense-tracker-bznphzocb-id27s-projects.vercel.app](https://expense-tracker-eta-taupe-58.vercel.app)
 
 
 
